@@ -16,7 +16,7 @@
     "framer-motion": "^12.23.11",
     "html2canvas": "^1.4.1",
     "lru-cache": "^11.2.2",
-    "next": "15.4.4",
+    "next": "15.4.10",
     "node-fetch": "^3.3.2",
     "puppeteer": "^24.15.0",
     "react": "19.1.0",
